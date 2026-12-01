@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101b31">
+  <title>Running Coach</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <main class="shell">
+    <section id="login-view" class="login-card">
+      <div class="brand-mark">RC</div>
+      <p class="eyebrow">TRAINING MANAGEMENT SYSTEM</p>
+      <h1>Running Coach</h1>
+      <p class="muted">Masuk menggunakan kode akses akun.</p>
+      <form id="login-form">
+        <label for="access-code">Kode akses</label>
+        <input id="access-code" autocomplete="username" placeholder="ADMIN atau kode atlet" required>
+        <div id="admin-secret-wrap" class="hidden">
+          <label for="admin-secret">PIN / rahasia admin</label>
+          <input id="admin-secret" type="password" autocomplete="current-password" placeholder="Masukkan rahasia admin">
+        </div>
+        <button type="submit" id="login-button">Masuk</button>
+        <p id="login-message" class="message" role="status"></p>
+      </form>
+      <p class="tiny muted">Akses admin memerlukan rahasia tambahan. Kode atlet bersifat rahasia dan tidak boleh dibagikan.</p>
+    </section>
+
+    <section id="app-view" class="hidden">
+      <header class="topbar">
+        <div><span class="brand-mark small">RC</span><strong>Running Coach</strong></div>
+        <div class="user-area"><span id="user-label"></span><button id="logout-button" class="secondary">Keluar</button></div>
+      </header>
+      <div class="welcome">
+        <p class="eyebrow">TRAINING MANAGEMENT SYSTEM</p>
+        <h1 id="welcome-title">Dashboard</h1>
+        <p class="muted" id="welcome-subtitle"></p>
+      </div>
+      <div id="dashboard-content" class="dashboard-grid"></div>
+    </section>
+  </main>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
